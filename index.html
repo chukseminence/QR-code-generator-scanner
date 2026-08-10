@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/generator.css">
+    <link rel="stylesheet" href="/scanner.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+    <link rel="stylesheet" href="/display.css">
+    <script src="https://cdn.jsdelivr.net/npm/jsqr/dist/jsQR.js"></script>
+    <title>QR Code Generator & Scanner</title>
+</head>
+<body>
+
+    
+
+
+    
+
+
+
+<div class="container">
+
+    <div class="card">
+    <h1>Welcome 👋</h1>
+    <div class="message" id="outputBox">
+      Waiting for input...
+    </div>
+  </div>
+
+
+
+    <nav>
+        <button type="button" class="nav-gene active">Generator</button>
+        <button type="button" class="nav-scan">Scanner</button>
+    </nav>
+
+    <div class="generator">
+        <h1>QR Code Generator</h1>
+        <p>Paste a URL or enter text to create a QR code</p>
+
+        <div class="generator-form">
+            <input type="text" placeholder="Enter text or URL" autocomplete="off">
+            <button type="button">Generate QR Code</button>
+        </div>
+
+        <div class="generator-img">
+            <img class="qr" src="/My_QR_Code_2-1024.jpeg" alt="QR code preview">
+        </div>
+
+        <div class="generator-btn">
+            <button type="button" class="btn-link">Download <i class="fa-solid fa-download"></i></button>
+        </div>
+    </div>
+
+    <div class="scanner" id="scan" hidden>
+        <h1>
+            QR Code Scanner or Reader
+            <button type="button" class="icon-button camera-button" title="Start camera" aria-label="Start camera">
+                <i class="fa-solid fa-camera"></i>
+            </button>
+            <button type="button" class="icon-button stop-button" title="Stop camera" aria-label="Stop camera" hidden>
+                <i class="fa-solid fa-circle-stop"></i>
+            </button>
+        </h1>
+
+        <form class="scanner-form">
+            <input type="file" accept="image/*">
+            <img class="qr" src="/My_QR_Code_2-1024.jpeg" alt="Selected QR code">
+            <video autoplay muted playsinline></video>
+
+            <div class="content">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <p>Upload QR Code to Scan</p>
+                <small>or use the camera button above</small>
+            </div>
+        </form>
+
+        <div class="scanner-details">
+            <textarea disabled aria-label="Scanned QR code result"></textarea>
+            <div class="btn">
+                <button type="button" class="close">Cancel</button>
+                <button type="button" class="copy">Copy</button>
+                <button type="button" class="open" hidden>Open Link</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="/script.js"></script>
+<script src="/generator.js"></script>
+<script src="/scanner.js"></script>
+<script src="/display.js"></script>
+</body>
+</html>

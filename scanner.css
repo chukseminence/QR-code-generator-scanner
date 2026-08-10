@@ -1,0 +1,136 @@
+ .scanner{
+    overflow: hidden;
+    height: 280px;
+    transition: height 0.2s;
+}
+
+.scanner h1{
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.scanner h1 .icon-button{
+    border: 0;
+    background: transparent;
+    font-size: x-large;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.scanner h1 .camera-button{
+    color: #0283d8;
+}
+
+.scanner h1 .stop-button{
+    color: crimson;
+}
+
+.scanner-form{
+    height: 225px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 2px dashed #777;
+    overflow: hidden;
+}
+
+.scanner-form img{
+    max-width: 180px;
+    max-height: 180px;
+    display: none;
+}
+
+.scanner-form video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.scanner-form input{
+    display: none;
+}
+
+.scanner-form .content{
+    color: #0283d8;
+    pointer-events: none;
+}
+
+.scanner-form .content i{
+    font-size: 4rem;
+}
+
+.scanner-form .content p{
+    font-size: 1.2rem;
+    margin-top: 15px;
+}
+
+.scanner-form .content small{
+    display: block;
+    margin-top: 6px;
+    color: #666;
+}
+
+.scanner-details{
+    margin-top: 5px;
+}
+
+.scanner-details textarea{
+    color: #333;
+    width: 100%;
+    height: 150px;
+    padding: 10px 15px;
+    outline: none;
+    font-size: 16px;
+    resize: none;
+    border-radius: 5px;
+}
+
+.scanner-details .btn{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.scanner-details .btn button{
+    height: 50px;
+    flex: 1;
+    background: #0283d8;
+    color: #fff;
+    font-size: 16px;
+    letter-spacing: 1px;
+    border-radius: 5px;
+}
+
+.scanner-details .btn button.open{
+    background: #1d8f4c;
+}
+
+.scanner.active{
+    height: 530px;
+}
+
+.scanner.active .scanner-form{
+    pointer-events: none;
+}
+
+.scanner-form.active-img img{
+    display: block;
+}
+
+.scanner-form.active-img .content,
+.scanner-form.active-img video{
+    display: none;
+}
+
+.scanner-form.active-video video{
+    display: block;
+}
+
+.scanner-form.active-video .content,
+.scanner-form.active-video img{
+    display: none;
+}
